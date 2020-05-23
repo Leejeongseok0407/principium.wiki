@@ -1,1 +1,1 @@
-principium
+[Rule](https://github.com/Leejeongseok0407/principium/wiki/Rule)
